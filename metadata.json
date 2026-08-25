@@ -1,0 +1,6 @@
+{
+  "name": "JOD to PKR Calculator",
+  "description": "Real-time Jordanian Dinar to Pakistani Rupee currency converter, calculator, remittance fees estimator, and exchange rate trends.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
